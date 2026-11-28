@@ -1,0 +1,4 @@
+aiogram
+aiosqlite
+edge-tts
+python-dotenv
