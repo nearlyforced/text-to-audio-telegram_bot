@@ -1,4 +1,4 @@
-aiogram
-aiosqlite
-edge-tts
-python-dotenv
+aiogram==3.34.0
+aiosqlite==0.22.1
+edge_tts==7.3.1
+python-dotenv==1.2.4
