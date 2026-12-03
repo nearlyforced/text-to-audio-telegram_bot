@@ -1,17 +1,17 @@
-# Секреты
+
 .env
 
-# Базы данных
+
 *.db
 users.db
 voices.db
 
-# Мусор Python и PyCharm
+
 __pycache__/
 .idea/
 .vscode/
 
-# Личные тесты и временные файлы
+
 test.py
 EDGE-TTS_test/
 backups/
