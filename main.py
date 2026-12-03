@@ -171,13 +171,13 @@ async def process_voice_gender(callback: CallbackQuery, state: FSMContext):
 
     voices = await voices_db.get_all_voices()
 
-    # Фильтруем
+
     matching = [
         v for v in voices
         if v["short_name"].startswith(lang + "-") and v["gender"] == gender
     ]
 
-    # Строим кнопки для каждого подходящего голоса
+
     buttons = []
     for v in matching:
         buttons.append([InlineKeyboardButton(

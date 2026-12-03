@@ -5,7 +5,7 @@ from voices_db import get_voice_info
 
 DB_PATH = Path(__file__).parent / "users.db"
 
-# Дефолтный голос: short_name, gender, categories, personalities
+# Дефолтный голос
 DEFAULT_VOICE = (
     "ru-RU-SvetlanaNeural",
     "Female",

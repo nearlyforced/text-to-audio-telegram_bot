@@ -3,9 +3,7 @@ import edge_tts
 
 from voices_db import init_voices_db, save_voice, is_voices_db_empty
 
-
 async def sync_voices():
-    """Загружает русские и английские голоса из edge-tts и сохраняет в базу."""
     await init_voices_db()
 
     if not await is_voices_db_empty():
@@ -31,7 +29,8 @@ async def sync_voices():
             )
             count_ru += 1
 
-        # Английские голоса (США, Великобритания, Австралия и т.д.)
+
+        # Английские голоса
         elif locale.startswith("en-"):
             await save_voice(
                 short_name=voice["ShortName"],
